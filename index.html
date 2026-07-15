@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MonKoin.ci | Le quotidien simplifié, l'économie ivoirienne valorisée</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo-monkoin.png" alt="Logo MonKoin - La punaise locale" class="main-logo">
+            </a>
+
+            <div class="search-bar">
+                <input type="text" placeholder="Rechercher un service, un produit (ex: Tomate, Électricien)...">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </div>
+
+            <nav class="user-actions">
+                <a href="#" class="action-item">
+                    <i class="far fa-user"></i>
+                    <span>Bonjour, Murielle</span>
+                </a>
+                <a href="#" class="action-item cart-item">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">3</span>
+                </a>
+                <a href="#" class="action-item notifications">
+                    <i class="far fa-bell"></i>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="categories-nav">
+        <div class="container nav-content">
+            <a href="#marche" class="cat-link active">Marché</a>
+            <a href="#artisans" class="cat-link">Artisans</a>
+            <a href="#mecanique" class="cat-link">Mécanicien</a>
+            <a href="#quincaillerie" class="cat-link">Quincaillerie</a>
+            <a href="#sante" class="cat-link">Santé</a>
+            <a href="#plus" class="cat-link">Plus <i class="fas fa-chevron-down"></i></a>
+        </div>
+    </nav>
+
+    <main>
+
+        <section class="hero">
+            <img src="images/hero-ban.jpg" alt="Marché ivoirien coloré" class="hero-bg">
+            <div class="container hero-content">
+                <h1>Tout le quotidien ivoirien, <br> livré directement chez vous !</h1>
+                <p>Commandez vos produits frais, réservez des services et soutenez l'économie de Cocody à Yopougon.</p>
+                <div class="hero-actions">
+                    <a href="#marche" class="btn btn-primary">Faire mon marché</a>
+                    <a href="#artisans" class="btn btn-secondary">Trouver un artisan</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-categories container">
+            <h2>Explorez par Catégorie</h2>
+            <div class="categories-grid">
+                <a href="#marche" class="category-card">
+                    <img src="images/icon-marche.png" alt="Icone Marché">
+                    <span>Marché</span>
+                </a>
+                <a href="#artisans" class="category-card">
+                    <img src="images/icon-artisan.png" alt="Icone Artisan">
+                    <span>Artisans</span>
+                </a>
+                <a href="#mecanique" class="category-card">
+                    <img src="images/icon-mecanique.png" alt="Icone Mécanicien">
+                    <span>Mécaniciens</span>
+                </a>
+                <a href="#quincaillerie" class="category-card">
+                    <img src="images/icon-quincaillerie.png" alt="Icone Quincaillerie">
+                    <span>Quincaillerie</span>
+                </a>
+                <a href="#sante" class="category-card">
+                    <img src="images/icon-sante.png" alt="Icone Santé">
+                    <span>Santé</span>
+                </a>
+                <a href="#tous" class="category-card">
+                    <img src="images/icon-plus.png" alt="Icone Plus">
+                    <span>Voir tout</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="services-showcase container" id="artisans">
+            <div class="section-header">
+                <h2>Services Populaires près de chez vous</h2>
+                <a href="#" class="view-all">Voir tout <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="items-grid">
+                <div class="item-card">
+                    <img src="images/serv-plombier.jpg" alt="Photo Plombier">
+                    <div class="item-details">
+                        <h3>Plombier</h3>
+                        <div class="rating">
+                            <span>4.8</span> <i class="fas fa-star"></i>
+                        </div>
+                        <p class="status disponible">Disponible</p>
+                        <a href="#" class="btn btn-sm">Réserver</a>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <img src="images/serv-electricien.jpg" alt="Photo Électricien">
+                    <div class="item-details">
+                        <h3>Électricien</h3>
+                        <div class="rating">
+                            <span>4.7</span> <i class="fas fa-star"></i>
+                        </div>
+                        <p class="status disponible">Disponible</p>
+                        <a href="#" class="btn btn-sm">Réserver</a>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <img src="images/serv-mecanicien.jpg" alt="Photo Mécanicien">
+                    <div class="item-details">
+                        <h3>Mécanicien</h3>
+                        <div class="rating">
+                            <span>4.6</span> <i class="fas fa-star"></i>
+                        </div>
+                        <p class="status occupe">Occupé</p>
+                        <a href="#" class="btn btn-sm">Réserver</a>
+                    </div>
+                </div>
+                 <div class="item-card">
+                    <img src="images/serv-livraison.jpg" alt="Photo Livraison">
+                    <div class="item-details">
+                        <h3>Livraison</h3>
+                        <div class="rating">
+                            <span>4.9</span> <i class="fas fa-star"></i>
+                        </div>
+                        <p class="status disponible">Disponible</p>
+                        <a href="#" class="btn btn-sm">Réserver</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="products-showcase container" id="marche">
+             <div class="section-header">
+                <h2>Le Marché Frais de Cocody</h2>
+                <a href="#" class="view-all">Voir tout <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="items-grid products-grid">
+                <div class="item-card product-card">
+                    <img src="images/prod-tomate.jpg" alt="Tomate fraiche">
+                    <div class="item-details">
+                        <h3>Tomate</h3>
+                        <p class="price">500 FCFA / kg</p>
+                        <button class="btn btn-cart"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+                <div class="item-card product-card">
+                    <img src="images/prod-oignon.jpg" alt="Oignon">
+                    <div class="item-details">
+                        <h3>Oignon</h3>
+                        <p class="price">400 FCFA / kg</p>
+                        <button class="btn btn-cart"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+                <div class="item-card product-card">
+                    <img src="images/prod-poisson.jpg" alt="Poisson">
+                    <div class="item-details">
+                        <h3>Poisson Rouge</h3>
+                        <p class="price">2 500 FCFA / kg</p>
+                        <button class="btn btn-cart"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+                <div class="item-card product-card">
+                    <img src="images/prod-piment.jpg" alt="Piment">
+                    <div class="item-details">
+                        <h3>Piment Vert Fais</h3>
+                        <p class="price">1 000 FCFA / kg</p>
+                        <button class="btn btn-cart"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="soutien-banner container">
+            <img src="images/vendeuse-marche.jpg" alt="Soutenir les vendeuses" class="soutien-bg">
+            <div class="soutien-overlay"></div>
+            <div class="soutien-content">
+                <h2>Soutenez les vendeuses <br> de nos marchés !</h2>
+                <p>Consommez local, faites grandir l'économie ivoirienne. C'est l'affaire de tous.</p>
+                <a href="#marche" class="btn btn-white">Acheter local</a>
+            </div>
+        </section>
+
+        <section class="security-features">
+            <div class="container security-grid">
+                <div class="security-card">
+                    <i class="fas fa-shield-alt icon-green"></i>
+                    <h3>Sécurisé et Fiable</h3>
+                    <p>Données protégées selon les standards internationaux.</p>
+                </div>
+                <div class="security-card">
+                    <i class="fas fa-lock icon-orange"></i>
+                    <h3>Paiement 100% Sécurisé</h3>
+                    <p>Méthodes locales (Orange, MTN, Wave) et cartes.</p>
+                </div>
+                <div class="security-card">
+                    <i class="fas fa-headset icon-green"></i>
+                    <h3>Support 24/7</h3>
+                    <p>Une équipe ivoirienne à votre écoute pour vous aider.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-section footer-about">
+                 <img src="images/logo-monkoin.png" alt="Logo MonKoin" class="footer-logo">
+                 <p>Le quotidien simplifié, l'économie locale valorisée.</p>
+            </div>
+            <div class="footer-section footer-links">
+                <h4>MonKoin.ci</h4>
+                <ul>
+                    <li><a href="#">À propos</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Mentions légales</a></li>
+                    <li><a href="#">Sécurité & Confidentialité</a></li>
+                </ul>
+            </div>
+            <div class="footer-section footer-app">
+                <h4>Téléchargez l'application</h4>
+                <div class="app-buttons">
+                    <a href="#"><img src="images/google-play.png" alt="Google Play"></a>
+                    <a href="#"><img src="images/app-store.png" alt="App Store"></a>
+                </div>
+            </div>
+            <div class="footer-section footer-country">
+                <img src="images/flag-civ.png" alt="Drapeau Côte d'Ivoire" class="footer-flag">
+                <span>Côte d'Ivoire</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 MonKoin CI. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
